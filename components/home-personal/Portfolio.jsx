@@ -61,7 +61,7 @@ function Portfolio() {
             </div>
             <div className="ml-auto vi-more">
               <a
-                href="https://www.linkedin.com/in/sofware-engineer-full-stack-developer/details/projects/"
+                href="https://www.linkedin.com/in/sarimxahid/details/projects/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="butn butn-sm butn-bord radius-30"

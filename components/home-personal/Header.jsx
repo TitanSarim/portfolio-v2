@@ -48,13 +48,14 @@ function Header() {
               <h1 className="fw-700 mb-10">
                 I&apos;m <span className="main-color">Sarim</span>
               </h1>
-              <h3>a software engineer</h3>
+              <h3>Software Engineer · Backend, Integrations &amp; AI</h3>
               <div className="row">
                 <div className="col-lg-9">
                   <div className="text mt-30">
                     <p>
-                      From the inception of a project to its completion, i
-                      employ a comprehensive and holistic approach.
+                      6+ years building scalable backend systems, event-driven
+                      integrations and AI-enabled applications across
+                      e-commerce and telecom.
                     </p>
                   </div>
                   <div className="d-flex align-items-center mt-60">
@@ -83,7 +84,7 @@ function Header() {
           </div>
           <div className="item">
             <h6 className="sub-title mb-10">Phone :</h6>
-            <span className="p-color">+966 5996 47591</span>
+            <span className="p-color">+966 5303 60214</span>
           </div>
           <div className="item">
             <h6 className="sub-title mb-10">Address :</h6>

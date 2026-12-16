@@ -46,7 +46,7 @@ function Contact() {
           <div className="col-lg-4 valign">
             <div className="sec-head info-box full-width md-mb80">
               <div className="phone fz-30 fw-600 underline main-color">
-                <a href="#0">+966 5996 47591</a>
+                <a href="tel:+966530360214">+966 5303 60214</a>
               </div>
               <div className="morinfo mt-50 pb-30 bord-thin-bottom">
                 <h6 className="mb-15">Address</h6>
@@ -54,14 +54,19 @@ function Contact() {
               </div>
               <div className="morinfo mt-30 pb-30 bord-thin-bottom">
                 <h6 className="mb-15">Email</h6>
-                <p>Sarimxahid123@gmail.com</p>
+                <p>
+                  <a href="mailto:Sarimxahid123@gmail.com">Sarimxahid123@gmail.com</a>
+                </p>
               </div>
 
               <div className="social-icon mt-50">
-                <a href="linkedin.com/in/muhammad-sarim-679576212/">
+                <a href="https://www.linkedin.com/in/sarimxahid/" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-linkedin"></i>
                 </a>
-                <a href="https://www.instagram.com/sarim2696/">
+                <a href="https://wa.me/966530360214" target="_blank" rel="noopener noreferrer">
+                  <i className="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.instagram.com/sarim2696/" target="_blank" rel="noopener noreferrer">
                   <i className="fab fa-instagram"></i>
                 </a>
               </div>
