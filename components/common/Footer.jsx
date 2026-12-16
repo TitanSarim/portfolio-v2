@@ -7,9 +7,9 @@ function Footer() {
         <div className="pt-30 pb-30 mt-80 bord-thin-top">
           <div className="text-center">
             <p className="fz-14">
-              © 2024 Design & Developed by{' '}
+              © {new Date().getFullYear()} Design & Developed by{' '}
               <span className="underline main-color">
-                <a href="https://www.linkedin.com/in/muhammad-sarim-679576212/" target="_blank">
+                <a href="https://www.linkedin.com/in/sarimxahid/" target="_blank" rel="noopener noreferrer">
                   Sarim
                 </a>
               </span>

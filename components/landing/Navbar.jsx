@@ -35,6 +35,11 @@ function Navbar() {
               </Link>
             </li>
             <li className="nav-item">
+              <Link className="nav-link" href="#experience" data-scroll-nav="2">
+                <span className="rolling-text">Experience</span>
+              </Link>
+            </li>
+            <li className="nav-item">
               <Link className="nav-link" href="#projects" data-scroll-nav="2">
                 <span className="rolling-text">Projects</span>
               </Link>
@@ -49,7 +54,7 @@ function Navbar() {
 
         <div className="contact-button">
           <a
-            href="https://www.linkedin.com/in/muhammad-sarim-679576212/"
+            href="https://www.linkedin.com/in/sarimxahid/"
             className="butn butn-sm butn-bg main-colorbg radius-5"
           >
             <span>

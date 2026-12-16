@@ -32,16 +32,16 @@ function Services() {
               <div className="icon-img-60 opacity-5 mb-40">
                 <img src="/assets/imgs/serv-icons/4.png" alt="" />
               </div>
-              <h5>Web Development</h5>
+              <h5>Backend &amp; APIs</h5>
               <div className="text mt-40">
                 <div className="mb-10">
-                  <span className="tag">Next.js</span>
-                  <span className="tag">React</span>
                   <span className="tag">Node/Nest</span>
+                  <span className="tag">Django</span>
+                  <span className="tag">PostgreSQL</span>
                 </div>
                 <p>
-                  High‑performance websites with SSR, SEO, and scalable
-                  REST/GraphQL APIs.
+                  Secure, scalable REST APIs and microservices for
+                  high-volume transactional systems like OMS and WMS.
                 </p>
               </div>
               {/* <Link href="" className="mt-40">
@@ -54,16 +54,16 @@ function Services() {
               <div className="icon-img-60 opacity-5 mb-40">
                 <img src="/assets/imgs/serv-icons/3.png" alt="" />
               </div>
-              <h5>App Development</h5>
+              <h5>Integrations &amp; Event-Driven Systems</h5>
               <div className="text mt-40">
                 <div className="mb-10">
-                  <span className="tag">React Native</span>
-                  <span className="tag">Expo</span>
-                  <span className="tag">Realtime</span>
+                  <span className="tag">Kafka</span>
+                  <span className="tag">AWS SQS</span>
+                  <span className="tag">Webhooks</span>
                 </div>
                 <p>
-                  Cross‑platform mobile apps with smooth UX, secure auth, and
-                  realtime chat.
+                  Reliable data sync across orders, inventory, fulfillment and
+                  third-party systems with OAuth2 and async messaging.
                 </p>
               </div>
               {/* <Link href="" className="mt-40">
@@ -76,16 +76,16 @@ function Services() {
               <div className="icon-img-60 opacity-5 mb-40">
                 <img src="/assets/imgs/serv-icons/5.png" alt="" />
               </div>
-              <h5>DevOps & Cloud</h5>
+              <h5>AI &amp; LLM Applications</h5>
               <div className="text mt-40">
                 <div className="mb-10">
-                  <span className="tag">AWS/Azure</span>
-                  <span className="tag">CI/CD</span>
-                  <span className="tag">Docker/K8s</span>
+                  <span className="tag">LangGraph</span>
+                  <span className="tag">RAG</span>
+                  <span className="tag">Tool Calling</span>
                 </div>
                 <p>
-                  Infrastructure, deployments, and monitoring with Terraform,
-                  Docker, and Kubernetes.
+                  LLM pipelines and support agents connected to business APIs,
+                  deployed on AWS with Docker, Kubernetes and CI/CD.
                 </p>
               </div>
               {/* <Link href="#" className="mt-40">

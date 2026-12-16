@@ -10,12 +10,15 @@ import About from '@/components/home-personal/About';
 import Portfolio from '@/components/home-personal/Portfolio';
 import Services from '@/components/home-personal/Services';
 import Skills from '@/components/home-personal/Skills';
+import Experience from '@/components/home-personal/Experience';
 import Marq from '@/components/home-personal/Marq';
 import Contact from '@/components/page-contact/Contact';
 import Footer from '@/components/common/Footer';
 
 export const metadata = {
-  title: 'Sarim',
+  title: 'Muhammad Sarim | Software Engineer — Backend, Integrations & AI',
+  description:
+    'Software Engineer in Riyadh with 6+ years building backend systems, event-driven integrations and AI/LLM applications using Node.js, NestJS, Django, Kafka, AWS and LangGraph.',
   icons: {
     icon: '/assets/imgs/favicon.ico',
     shortcut: '/assets/imgs/favicon.ico',
@@ -45,6 +48,7 @@ export default function Home() {
             <Marq/>
             <Services/>
             <Skills/>
+            <Experience/>
             <Portfolio/>
             <Contact/>
             <Footer/>

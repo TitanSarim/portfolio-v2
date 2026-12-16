@@ -30,16 +30,18 @@ function About() {
               <div className="text">
                 <h4 className="mb-30">
                   I&apos;m a <span className="fw-200">Software Engineer</span>{" "}
-                  from Riyadh, Saudi Arabia, currently working in software
-                  development
+                  based in Riyadh, Saudi Arabia, building backend, integration
+                  and AI-enabled systems
                 </h4>
                 <p>
-                  I specialize in transforming complex challenges into
-                  efficient, scalable, and user-friendly solutions. With a
-                  passion for innovative development, I&apos;ve successfully
-                  delivered web and mobile applications for various clients,
-                  from startups to established companies, helping them achieve
-                  their business goals through cutting-edge technology.
+                  I have 6+ years of experience delivering backend services,
+                  distributed systems and enterprise integrations across
+                  e-commerce and telecom. At Jazi I own order and warehouse
+                  management systems built on Kafka and AWS, and I build
+                  LangGraph support agents, RAG pipelines and Qwen model
+                  inference work. I enjoy turning business requirements into
+                  reliable production systems with Node.js, NestJS, Django,
+                  PostgreSQL and DynamoDB.
                 </p>
 
                 <div className="numbers mt-50">
@@ -47,9 +49,9 @@ function About() {
                     <div className="col-md-6">
                       <div className="item bord-thin-top pt-30 d-flex align-items-end mt-20">
                         <div>
-                          <h3 className="fw-300 mb-10">100%</h3>
+                          <h3 className="fw-300 mb-10">6+</h3>
                           <h6 className="p-color sub-title">
-                            Clients Satisfaction
+                            Years of Experience
                           </h6>
                         </div>
                         <div className="ml-auto">
@@ -62,9 +64,9 @@ function About() {
                     <div className="col-md-6">
                       <div className="item bord-thin-top pt-30 d-flex align-items-end mt-20">
                         <div>
-                          <h3 className="fw-300 mb-10">100+</h3>
+                          <h3 className="fw-300 mb-10">4</h3>
                           <h6 className="p-color sub-title">
-                            Projects Completed
+                            Certifications
                           </h6>
                         </div>
                         <div className="ml-auto">

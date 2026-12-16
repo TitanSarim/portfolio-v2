@@ -2,11 +2,11 @@ import React from "react";
 
 function Marq() {
   const items = [
-    "Web Design",
-    "Web Development",
-    "Devops Development",
-    "Frontend Development",
-    "Backend Development",
+    "Backend Engineering",
+    "System Integration",
+    "AI & LLM Applications",
+    "Microservices",
+    "Cloud & DevOps",
   ];
   return (
     <section className="marq">
