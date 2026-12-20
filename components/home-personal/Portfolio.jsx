@@ -3,6 +3,10 @@ import React, { useEffect } from "react";
 
 function Portfolio() {
   function Playing() {
+    // Stacked cards are taller than a phone screen, so pinning would hide their
+    // lower part (including the video controls). Let them scroll normally.
+    if (window.matchMedia("(max-width: 991px)").matches) return;
+
     gsap.registerPlugin(ScrollTrigger);
 
     const cards = document.querySelectorAll(".cards .card-item");
@@ -73,6 +77,53 @@ function Portfolio() {
           </div>
         </div>
         <div className="cards">
+          <div className="card-item sub-bg">
+            <div className="row">
+              <div className="col-lg-5">
+                <div className="cont">
+                  <div>
+                    <div className="mb-15">
+                      <span className="tag">Qwen3 8B</span>
+                      <span className="tag">Voice AI</span>
+                      <span className="tag">English / Arabic</span>
+                    </div>
+                    <h4>Local AI Customer Support Agent</h4>
+                  </div>
+                  <div>
+                    <p>
+                      Voice and text support agent that runs entirely on one
+                      laptop, with no cloud AI calls. It looks up orders, cites
+                      store policy in its answers, resists prompt tricks and
+                      opens a ticket for a human once the customer confirms.
+                      Median text reply: 2.3s. Demo uses sample store data.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-7">
+                <div className="img text-center">
+                  <video
+                    controls
+                    playsInline
+                    preload="none"
+                    poster="/assets/imgs/works/ai-support-agent/poster.jpg"
+                    aria-label="Local AI customer support agent demo"
+                    style={{
+                      width: "min(100%, 440px, 56vh)",
+                      height: "auto",
+                      aspectRatio: "4 / 5",
+                      borderRadius: "10px",
+                    }}
+                  >
+                    <source
+                      src="/assets/imgs/works/ai-support-agent/demo.mp4"
+                      type="video/mp4"
+                    />
+                  </video>
+                </div>
+              </div>
+            </div>
+          </div>
           <div className="card-item sub-bg">
             <div className="row">
               <div className="col-lg-5">
