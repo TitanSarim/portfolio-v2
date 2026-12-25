@@ -41,7 +41,7 @@ function About() {
                   LangGraph support agents, RAG pipelines and Qwen model
                   inference work. I enjoy turning business requirements into
                   reliable production systems with Node.js, NestJS, Django,
-                  PostgreSQL and DynamoDB, and I am studying for an MS in
+                  PostgreSQL and DynamoDB, and I am studying for a Master&apos;s in
                   Artificial Intelligence.
                 </p>
 

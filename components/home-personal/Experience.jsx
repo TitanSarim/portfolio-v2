@@ -71,7 +71,7 @@ const experience = [
 ];
 
 const education = [
-  { title: "MS in Artificial Intelligence", note: "St. Mary's University · 09/2026 – 12/2028 (In progress)" },
+  { title: "Master's in Artificial Intelligence", note: "St. Mary's University · 09/2026 – 12/2028 (In progress)" },
   { title: "Bachelor's in Software Engineering (BSSE)", note: "Virtual University of Pakistan" },
 ];
 
