@@ -20,6 +20,12 @@ const skills = [
   { name: "Kubernetes", area: "DevOps", icon: "kubernetes/326CE5" },
   { name: "Terraform", area: "DevOps", icon: "terraform/844FBA" },
   { name: "React / Next.js", area: "Frontend", icon: "react/61DAFB" },
+  { name: "FastAPI", area: "Backend", icon: "fastapi/009688" },
+  { name: ".NET", area: "Backend", icon: "dotnet/512BD4" },
+  { name: "GraphQL", area: "API", icon: "graphql/E10098" },
+  { name: "PyTorch", area: "AI / ML", icon: "pytorch/EE4C2C" },
+  { name: "Helm", area: "DevOps", icon: "helm/FFFFFF" },
+  { name: "Grafana", area: "Monitoring", icon: "grafana/F46800" },
 ];
 
 function Skills() {

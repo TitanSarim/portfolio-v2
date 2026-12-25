@@ -2,7 +2,7 @@ import React from "react";
 
 const experience = [
   {
-    role: "Software Engineer",
+    role: "Senior Software Engineer",
     company: "Jazi — E-commerce Platform",
     period: "11/2025 – Present",
     location: "Riyadh, KSA",
@@ -18,7 +18,7 @@ const experience = [
   {
     role: "Software Engineer",
     company: "Byte Legion",
-    period: "9/2023 – 11/2024 · Rejoined 5/2025 – 10/2025",
+    period: "9/2023 – 11/2024 · Rejoined 5/2025 – 11/2025",
     location: "Hybrid, USA",
     points: [
       "Directed full-stack development of web and mobile applications with real-time communication features.",
@@ -45,29 +45,37 @@ const experience = [
     company: "CodeSix",
     period: "06/2021 – 08/2023",
     location: "Lahore, Pakistan",
-    points: [],
-    tags: [],
+    points: [
+      "Built a real-time streaming application with Kafka, Node.js and TypeScript, secured with OAuth 2.0.",
+      "Led full-stack development of a real estate platform with NestJS, Prisma, AWS S3 and Lambda, including real-time chat support.",
+      "Designed a scalable microservices architecture with RabbitMQ, Redis and Node.js, deployed with Docker and CI/CD.",
+    ],
+    tags: ["Node.js", "NestJS", "TypeScript", "Kafka", "RabbitMQ", "Redis", "AWS", "Docker"],
   },
   {
     role: "Junior Software Engineer",
     company: "Systems Limited",
     period: "01/2020 – 05/2021",
     location: "Lahore, Pakistan",
-    points: [],
-    tags: [],
+    points: [
+      "Built a secure e-wallet with Node.js, Strapi and relational databases, including transaction history and CRM features.",
+      "Developed 3D interactive visualizations with Three.js and React, with payment gateway integration.",
+      "Developed REST APIs with structured database design and Redis caching for Strapi and Next.js applications.",
+    ],
+    tags: ["Node.js", "Strapi", "React", "Three.js", "Next.js", "Redis"],
   },
 ];
 
 const education = [
-  { title: "Bachelor's in Software Engineering (BSSE)", note: "Completed" },
-  { title: "MBA in Supply Chain Management", note: "In progress" },
+  { title: "MS in Artificial Intelligence", note: "St. Mary's University · 09/2026 – 12/2028 (In progress)" },
+  { title: "Bachelor's in Software Engineering (BSSE)", note: "Virtual University of Pakistan" },
 ];
 
 const certifications = [
-  "AWS Certified Solutions Architect",
-  "Google Certified — MySQL",
-  "MongoDB Certified — Document Model",
-  "Cisco Certified CyberOps Associate",
+  "AWS Cloud Solutions Architect Specialization",
+  "Google Data Analytics Professional Certificate",
+  "MongoDB — From Relational Model (SQL) to Document Model",
+  "Cisco — Cybersecurity Essentials",
 ];
 
 function Experience() {

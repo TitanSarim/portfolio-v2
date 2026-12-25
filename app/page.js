@@ -16,9 +16,9 @@ import Contact from '@/components/page-contact/Contact';
 import Footer from '@/components/common/Footer';
 
 export const metadata = {
-  title: 'Muhammad Sarim | Software Engineer — Backend, Integrations & AI',
+  title: 'Muhammad Sarim | Senior Software Engineer — Backend, Integrations & AI',
   description:
-    'Software Engineer in Riyadh with 6+ years building backend systems, event-driven integrations and AI/LLM applications using Node.js, NestJS, Django, Kafka, AWS and LangGraph.',
+    'Senior Software Engineer in Riyadh with 6+ years building backend systems, event-driven integrations and AI/LLM applications using Node.js, NestJS, Django, Kafka, AWS and LangGraph.',
   icons: {
     icon: '/assets/imgs/favicon.ico',
     shortcut: '/assets/imgs/favicon.ico',
