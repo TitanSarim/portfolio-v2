@@ -29,7 +29,7 @@ function About() {
               <h6 className="sub-title main-color mb-30">About Me</h6>
               <div className="text">
                 <h4 className="mb-30">
-                  I&apos;m a <span className="fw-200">Software Engineer</span>{" "}
+                  I&apos;m a <span className="fw-200">Senior Software Engineer</span>{" "}
                   based in Riyadh, Saudi Arabia, building backend, integration
                   and AI-enabled systems
                 </h4>
@@ -41,7 +41,8 @@ function About() {
                   LangGraph support agents, RAG pipelines and Qwen model
                   inference work. I enjoy turning business requirements into
                   reliable production systems with Node.js, NestJS, Django,
-                  PostgreSQL and DynamoDB.
+                  PostgreSQL and DynamoDB, and I am studying for an MS in
+                  Artificial Intelligence.
                 </p>
 
                 <div className="numbers mt-50">
