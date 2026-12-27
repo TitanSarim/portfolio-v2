@@ -23,6 +23,7 @@ const experience = [
     period: "9/2023 – 11/2024 · Rejoined 5/2025 – 11/2025",
     location: "Hybrid, USA",
     points: [
+      "Developed Odoo Pilot, an AI workspace whose agents scope, configure and build Odoo projects with human approval before any change.",
       "Directed full-stack development of web and mobile applications with real-time communication features.",
       "Designed secure APIs and microservices, with event-driven workflows using Kafka, OAuth 2.0, webhooks and scheduled jobs.",
       "Automated containerized deployments with CI/CD pipelines, Docker, Kubernetes, Jenkins and Terraform.",

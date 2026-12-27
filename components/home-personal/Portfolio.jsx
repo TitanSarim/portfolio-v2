@@ -83,16 +83,82 @@ function Portfolio() {
                 <div className="cont">
                   <div>
                     <div className="mb-15">
+                      <span className="tag">AI Agents</span>
+                      <span className="tag">Odoo ERP</span>
+                      <span className="tag">Human Approval</span>
+                    </div>
+                    <h4>Odoo Pilot — AI Workspace for Odoo Teams</h4>
+                  </div>
+                  <div>
+                    <p>
+                      Developed at Byte Legion. AI agents turn client
+                      requirements into scoped estimates, configure Odoo, build
+                      custom modules and turn Figma designs into Odoo websites.
+                      Nothing runs until an authorised person approves it, and
+                      every run keeps an execution history.
+                    </p>
+                    <a
+                      href="https://odoopilot.ai/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline mt-15"
+                    >
+                      <span className="text main-color sub-title">
+                        Visit odoopilot.ai <i className="ti-arrow-top-right"></i>
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div className="col-lg-7">
+                <div className="img gallery-carousel">
+                  <div className="gallery-track">
+                    <img
+                      src="/assets/imgs/works/odoopilot/odoopilot-1.png"
+                      alt="Odoo Pilot: Today dashboard"
+                    />
+                    <img
+                      src="/assets/imgs/works/odoopilot/odoopilot-5.png"
+                      alt="Odoo Pilot: Requirement discovery and estimate"
+                    />
+                    <img
+                      src="/assets/imgs/works/odoopilot/odoopilot-4.png"
+                      alt="Odoo Pilot: Opportunities pipeline"
+                    />
+                    <img
+                      src="/assets/imgs/works/odoopilot/odoopilot-2.png"
+                      alt="Odoo Pilot: Pilot assistant panel"
+                    />
+                    {/* Duplicate for seamless loop */}
+                    <img
+                      src="/assets/imgs/works/odoopilot/odoopilot-1.png"
+                      alt="Odoo Pilot: Today dashboard"
+                    />
+                    <img
+                      src="/assets/imgs/works/odoopilot/odoopilot-5.png"
+                      alt="Odoo Pilot: Requirement discovery and estimate"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="card-item sub-bg">
+            <div className="row">
+              <div className="col-lg-5">
+                <div className="cont">
+                  <div>
+                    <div className="mb-15">
                       <span className="tag">Qwen3 8B</span>
                       <span className="tag">Voice AI</span>
                       <span className="tag">English / Arabic</span>
                     </div>
-                    <h4>Local AI Customer Support Agent</h4>
+                    <h4>AI Customer Support Agent</h4>
                   </div>
                   <div>
                     <p>
-                      Voice and text support agent that runs entirely on one
-                      laptop, with no cloud AI calls. It looks up orders, cites
+                      Voice and text support agent on a self-hosted,
+                      GPU-accelerated model, with no cloud AI calls. It looks up orders, cites
                       store policy in its answers, resists prompt tricks and
                       opens a ticket for a human once the customer confirms.
                       Median text reply: 2.3s. Demo uses sample store data.
@@ -107,7 +173,7 @@ function Portfolio() {
                     playsInline
                     preload="none"
                     poster="/assets/imgs/works/ai-support-agent/poster.jpg"
-                    aria-label="Local AI customer support agent demo"
+                    aria-label="AI customer support agent demo"
                     style={{
                       width: "min(100%, 440px, 56vh)",
                       height: "auto",
@@ -209,9 +275,10 @@ function Portfolio() {
                   </div>
                   <div>
                     <p>
-                      AI‑powered CRM with GPT‑5 insights, Form.io workflows,
-                      realtime updates, and microservices for dealership
-                      operations.
+                      CRM for car dealerships with agentic AI features built on
+                      GPT‑5 and customized GLM models for chat, sales insights
+                      and content generation, plus Form.io workflows, realtime
+                      updates and microservices.
                     </p>
                     {/* <a href="/project-details" className="underline mt-15">
                       <span className="text main-color sub-title">
